@@ -8,6 +8,7 @@
 # In[1]:
 
 
+import utils.session
 import tkinter as tk
 import PIL
 import cv2
