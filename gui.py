@@ -8,6 +8,7 @@
 # In[1]:
 
 
+import utils.session
 import tkinter as tk
 import PIL
 import cv2
@@ -20,6 +21,7 @@ from tkinter import filedialog
 from tqdm import tqdm
 from skimage import exposure
 
+import utils.transport
 # load the previously trained model
 model = load_model('final_model.h5')
 
